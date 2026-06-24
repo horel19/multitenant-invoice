@@ -1,0 +1,85 @@
+# ==========================================
+# Root .gitignore for Multitenant Invoice App
+# ==========================================
+
+# ------------------------------------------
+# .NET / C# / Visual Studio / MSBuild
+# ------------------------------------------
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Log]s/
+/InvoiceBackend/bin/
+/InvoiceBackend/obj/
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache & temporary files
+.vs/
+_ReSharper*/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.lsp.html
+*.dll
+*.pdb
+*.exe
+
+# ------------------------------------------
+# Node / Angular / Web
+# ------------------------------------------
+# Compiled output
+/InvoiceFrontend/dist/
+/InvoiceFrontend/tmp/
+/InvoiceFrontend/out-tsc/
+/InvoiceFrontend/bazel-out/
+
+# Dependency directories
+/InvoiceFrontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Angular Cache
+/InvoiceFrontend/.angular/
+.sass-cache/
+
+# Testing/Coverage
+/InvoiceFrontend/coverage/
+/InvoiceFrontend/testem.log
+/InvoiceFrontend/typings/
+
+# ------------------------------------------
+# IDEs & Editors
+# ------------------------------------------
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# Visual Studio Code (Keep shared tasks/configs but ignore workspace-specific caches)
+/InvoiceFrontend/.vscode/*
+!/InvoiceFrontend/.vscode/settings.json
+!/InvoiceFrontend/.vscode/tasks.json
+!/InvoiceFrontend/.vscode/launch.json
+!/InvoiceFrontend/.vscode/extensions.json
+!/InvoiceFrontend/.vscode/mcp.json
+.history/*
+
+# ------------------------------------------
+# Database & Secrets
+# ------------------------------------------
+.env
+.env.*
+!*.example
+*.local

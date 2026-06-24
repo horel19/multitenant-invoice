@@ -1,0 +1,15 @@
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2025-latest
+    container_name: invoice_db
+    ports:
+      - "1433:1433"
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=abc123???
+    volumes:
+      - mssql_data:/var/opt/mssql
+#      - ./init_invoice_db.sql:/tmp/init_invoice_db.sql
+
+volumes:
+  mssql_data:
